@@ -1,4 +1,33 @@
-## Hi there 👋
+# Hey, I'm Athul Unnikrishnan 👋
+
+🐍 Python Full Stack Developer
+
+Building things with Python, Django & React. Always learning, coding and exploring new technologies.
+
+- 💻 Interested in Full Stack & Backend Development
+- 🌱 Learning and improving every day
+- 🎯 Open to Junior Developer opportunities
+- 📍 Kerala, India
+
+### ⚡ Tech Stack
+
+`Python` `Django` `DRF` `React` `JavaScript` `HTML` `CSS` `Bootstrap` `SQL` `PostgreSQL` `MySQL` `Git` `GitHub`
+
+### 🚀 Projects
+
+- **ThozhilConnect** – Full Stack Job Portal
+- **AirBooking** – Flight Booking Application
+- **NoteAI** – Voice-Enabled Notes Application
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=athulunni7-git&show_icons=true&theme=tokyonight&hide_border=true)
+
+### 🤝 Let's Connect
+
+[LinkedIn](linkedin.com/in/athulunnikrishnan-/) · [GitHub](https://github.com/athulunni7-git)
+
+*Code. Learn. Build. Repeat.* 🚀
 
 <!--
 **athulunni7-git/athulunni7-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
