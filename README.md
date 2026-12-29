@@ -25,7 +25,7 @@ Building things with Python, Django & React. Always learning, coding and explori
 
 ### 🤝 Let's Connect
 
-[LinkedIn](linkedin.com/in/athulunnikrishnan-/) · [GitHub](https://github.com/athulunni7-git)
+[LinkedIn](https://www.linkedin.com/in/athulunnikrishnan-/) · [GitHub](https://github.com/athulunni7-git)
 
 *Code. Learn. Build. Repeat.* 🚀
 
