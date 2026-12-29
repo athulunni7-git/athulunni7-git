@@ -21,27 +21,17 @@ Building things with Python, Django & React. Always learning, coding and explori
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=athulunni7-git&show_icons=true&theme=tokyonight&hide_border=true)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=athulunni7-git&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;cache_seconds=86400" alt="GitHub stats for athulunni7-git" />
+</p>
 
 ### 🤝 Connect with me
 
-<p>
-  <a href="https://www.linkedin.com/in/athulunnikrishnan-/" style="text-decoration: none;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30"/>
-  </a>
-  &nbsp;&nbsp;
-
-  <a href="https://github.com/athulunni7-git" style="text-decoration: none;">
-    <img src="https://cdn.simpleicons.org/github/white" width="30"/>
-  </a>
-  &nbsp;&nbsp;
-
-  <a href="mailto:athulunnikrishnan.in@gmail.com" style="text-decoration: none;">
-    <img src="https://img.icons8.com/fluency/48/gmail-new.png" width="30"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/athulunnikrishnan-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/athulunni7-git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:athulunnikrishnan.in@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
-
 
 *Code. Learn. Build. Repeat.* 🚀
 
