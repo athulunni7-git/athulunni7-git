@@ -26,9 +26,19 @@ Building things with Python, Django & React. Always learning, coding and explori
 
 ### 🤝 Connect with me
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30"/>](https://www.linkedin.com/in/athulunnikrishnan-/)
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"/>](https://github.com/athulunni7-git)
-[<img src="https://img.icons8.com/fluency/48/gmail-new.png" width="30"/>](mailto:athulunnikrishnan.in@gmail.com)
+<a href="https://www.linkedin.com/in/athulunnikrishnan-/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://github.com/athulunni7-git">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" style="filter: invert(1);"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="mailto:athulunnikrishnan.in@gmail.com">
+  <img src="https://img.icons8.com/fluency/48/gmail-new.png" width="30"/>
+</a>
 
 *Code. Learn. Build. Repeat.* 🚀
 
