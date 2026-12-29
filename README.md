@@ -32,7 +32,7 @@ Building things with Python, Django & React. Always learning, coding and explori
 &nbsp;&nbsp;&nbsp;
 
 <a href="https://github.com/athulunni7-git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" style="filter: invert(1);"/>
+  <img src="https://cdn.simpleicons.org/github/white" width="30"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 
