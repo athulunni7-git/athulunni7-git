@@ -24,13 +24,14 @@ Building things with Python, Django & React. Always learning, coding and explori
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=athulunni7-git&show_icons=true&theme=tokyonight&hide_border=true)
 
 
-### 🤝 Let's Connect
+### 🤝 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athulunnikrishnan-/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github&logoColor=white)](https://github.com/athulunni7-git)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white)](mailto:athulunnikrishnan.in@gmail.com)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30"/>](https://www.linkedin.com/in/athulunnikrishnan-/)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"/>](https://github.com/athulunni7-git)
+[<img src="https://img.icons8.com/fluency/48/gmail-new.png" width="30"/>](mailto:athulunnikrishnan.in@gmail.com)
 
 *Code. Learn. Build. Repeat.* 🚀
+
 
 <!--
 **athulunni7-git/athulunni7-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
